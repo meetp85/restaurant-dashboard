@@ -132,7 +132,7 @@ with st.sidebar:
 c_left, c_right = st.columns([3, 1])
 with c_left:
     st.markdown("## 🍽️ Spice Garden Restaurant — March 2026")
-    st.caption(f"Nagpur  ·  {len(df)} transactions shown  ·  Updated {datetime.now().strftime('%d %b %Y')}")
+    st.caption(f"Pune  ·  {len(df)} transactions shown  ·  Updated {datetime.now().strftime('%d %b %Y')}")
 with c_right:
     if uploaded:
         st.success("✅ Live client data")
