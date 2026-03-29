@@ -12,7 +12,7 @@ HOW TO DEPLOY FREE (Streamlit Cloud):
     2. Go to share.streamlit.io → New app → Select your repo
     3. Done. Share the URL with client.
 
-AUTHOR: [Your Name] | [Your Startup] | Pune
+AUTHOR: [Meet] | [Your Startup] | Pune
 """
 
 import streamlit as st
@@ -382,4 +382,4 @@ with i3:
     )
 
 st.markdown("---")
-st.caption("Built by [Your Startup Name] · Nagpur · Data is confidential and private to this client")
+st.caption("Built by [Meet] · Pune · Data is confidential and private to this client")
